@@ -1,7 +1,11 @@
 # Pass4Wallet-IPA
 IPA File of the Pass4Wallet app that got deleted from the app store
 
-**About Pass4Wallet**
+# Downlad
+
+You can get it from the [[Release|[(https://github.com/zerafi7bk/Pass4Wallet-IPA)]
+
+# **About Pass4Wallet**
 (This is the description from the app store)
 
 IMPORTANT: this is not a digital wallet. It does not handle any currency or cryptocurrency. But we all usually have tons of other unneeded plastic in our wallets. Store cards, discount cards, coupons, etc. Pass4Wallet addresses that problem, allowing us to digitalize them.
