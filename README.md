@@ -3,6 +3,7 @@ IPA File of the Pass4Wallet app that got deleted from the app store
 
 **About Pass4Wallet**
 (This is the description from the app store)
+
 IMPORTANT: this is not a digital wallet. It does not handle any currency or cryptocurrency. But we all usually have tons of other unneeded plastic in our wallets. Store cards, discount cards, coupons, etc. Pass4Wallet addresses that problem, allowing us to digitalize them.
 
 You don't have to rely on your card merchants/providers anymore, and many of them do not provide support for the Apple Wallet. With Pass4Wallet, you are the one in charge. 
