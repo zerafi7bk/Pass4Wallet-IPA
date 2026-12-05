@@ -3,7 +3,7 @@ IPA File of the Pass4Wallet app that got deleted from the app store
 
 # Downlad
 
-You can get it by clicking [**HERE**](https://github.com/zerafi7bk/Pass4Wallet-IPA/releases/tag/V1-4.3.1) or download the zip
+You can get it by clicking [**HERE**]([https://github.com/zerafi7bk/Pass4Wallet-IPA/releases/tag/V1-4.3.1](https://github.com/zerafi7bk/Pass4Wallet-IPA/releases/download/V1-4.3.1/Pass4Wallet.4.3.1.ipa)) or download the zip
 
 # **About Pass4Wallet**
 (This is the description from the app store)
